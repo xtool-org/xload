@@ -1,7 +1,7 @@
 import Foundation
 import CXLoad
 
-@c @implementation func xload_load() {
+@c @implementation package func xload_load() {
     print("[XLoad] Loading...")
 
     Task {
