@@ -1,5 +1,5 @@
 {
-  "originHash" : "5395e166b534ffa2d34700352867c38c1a52b93b448867c6fee3010740e060f2",
+  "originHash" : "8986a865fdb28cedc8f3e4bde1f70fbf41c8c7e9079e1d1c56762677c2493822",
   "pins" : [
     {
       "identity" : "dlkit",
@@ -8,15 +8,6 @@
       "state" : {
         "revision" : "b62413f5676b2957fd8e8bf0d295ed2053b212c7",
         "version" : "3.6.1"
-      }
-    },
-    {
-      "identity" : "ellekit",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/kabiroberai/ellekit",
-      "state" : {
-        "branch" : "swiftpm-fixes",
-        "revision" : "786355d5248a6c43e6ff6decdf228b5ef9fcd820"
       }
     },
     {

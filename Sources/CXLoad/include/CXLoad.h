@@ -1,12 +1,16 @@
 #ifndef CXLoad_h
 #define CXLoad_h
 
+#include <stdbool.h>
+
 // MARK: - declared in Swift
 
 void xload_load();
-// Swift also declares `xload_wrap_view` but it's not cdecl
+// Swift also declares `xload_erase_view` but it's not cdecl
 
 // MARK: - declared in C
-void xload_install_hooks();
+
+/// Whether dyld redirected `DebugReplaceableView.init` to `xload_erase_view`.
+bool xload_is_erasure_hooked(void);
 
 #endif

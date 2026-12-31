@@ -25,21 +25,20 @@ let package = Package(
             branch: "debug-trait",
             traits: [], // disable DEBUG_ONLY
         ),
-        .package(
-            url: "https://github.com/kabiroberai/ellekit",
-            branch: "swiftpm-fixes",
-        ),
     ],
     targets: [
         .target(
             name: "CXLoad"
         ),
         .target(
+            name: "SwiftUISPI"
+        ),
+        .target(
             name: "XLoad",
             dependencies: [
                 "CXLoad",
+                "SwiftUISPI",
                 .product(name: "InjectionImpl", package: "InjectionLite"),
-                .product(name: "ellekit", package: "ellekit"),
             ]
         ),
     ],
